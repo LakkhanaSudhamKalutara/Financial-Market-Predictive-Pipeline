@@ -351,8 +351,7 @@ if raw_df is not None:
             yaxis=dict(
                 gridcolor="rgba(255, 255, 255, 0.05)",
                 tickfont=dict(color="#9ca3af"),
-                title="Price in LKR",
-                titlefont=dict(color="#9ca3af")
+                title=dict(text="Price in LKR", font=dict(color="#9ca3af"))
             ),
             legend=dict(
                 font=dict(color="#d1d5db"),
@@ -394,8 +393,7 @@ if raw_df is not None:
             yaxis=dict(
                 gridcolor="rgba(255, 255, 255, 0.05)",
                 tickfont=dict(color="#9ca3af"),
-                title="Volume",
-                titlefont=dict(color="#9ca3af")
+                title=dict(text="Volume", font=dict(color="#9ca3af"))
             ),
             height=220,
             margin=dict(l=40, r=40, t=40, b=30),
@@ -468,14 +466,12 @@ if raw_df is not None:
                 xaxis=dict(
                     gridcolor="rgba(255, 255, 255, 0.05)",
                     tickfont=dict(color="#9ca3af"),
-                    title="Actual 5-Day Moving Avg (LKR)",
-                    titlefont=dict(color="#9ca3af")
+                    title=dict(text="Actual 5-Day Moving Avg (LKR)", font=dict(color="#9ca3af"))
                 ),
                 yaxis=dict(
                     gridcolor="rgba(255, 255, 255, 0.05)",
                     tickfont=dict(color="#9ca3af"),
-                    title="Predicted 5-Day Moving Avg (LKR)",
-                    titlefont=dict(color="#9ca3af")
+                    title=dict(text="Predicted 5-Day Moving Avg (LKR)", font=dict(color="#9ca3af"))
                 ),
                 height=450,
                 margin=dict(l=40, r=40, t=20, b=20),
